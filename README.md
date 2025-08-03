@@ -91,7 +91,7 @@ Customize the color scheme by editing the CSS variables in `styles.css`:
 ## File Structure
 
 ```
-portolio/
+portfolio/
 ├── index.html          # Main HTML file
 ├── styles.css          # CSS styling
 ├── script.js           # JavaScript functionality
